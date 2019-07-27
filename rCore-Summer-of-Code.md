@@ -2,16 +2,20 @@
 ### 还在坚持
 | Github | Name | TA |
 |--------|------|----|
-|BalladeChan|陈英杰|陈嘉杰|
 |chao_wu8@163.com|吴超|刘丰源|
-|806998861@qq.com|贺鹏飞|潘庆霖|
 |coolbacon|许雪松|潘庆霖|
-|835277397@qq.com|唐智健|王润基|
 |Zhenyanjie|甄艳洁|戴臻旸|
 |Yourens|沈游人|王润基|
 |MashPlant|李晨昊|刘丰源|
 |huangchunzhen|黄淳祯|贾越凯|
 |DeathWish5|张译仁|王润基|
+
+### 第二周离开
+| Github | Name | TA |
+|--------|------|----|
+|835277397@qq.com|唐智健|王润基|
+|BalladeChan|陈英杰|陈嘉杰|
+|806998861@qq.com|贺鹏飞|潘庆霖|
 
 ### 第一周离开
 | Github | Name | TA |

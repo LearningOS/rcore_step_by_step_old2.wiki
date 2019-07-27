@@ -27,7 +27,8 @@
 - https://github.com/rcore-os/rCore/wiki/tutorial
 
 ## 周进展
-- [第一周](https://github.com/LearningOS/rcore_step_by_step/issues/7)
+- [第二周](https://github.com/LearningOS/rcore_step_by_step/issues/1)
+- [第一周](https://github.com/LearningOS/old_rcore_step_by_step/issues/7)
 
 ## rCore挑战项目
 - [rCore挑战项目](https://github.com/rcore-os/rCore/wiki/Challenges)

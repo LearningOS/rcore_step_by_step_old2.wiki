@@ -20,6 +20,7 @@ It comes with a window manager as well as basic applications like an
 - **bkernel**           ([repository](https://github.com/rasendubi/bkernel))
 - **Quasar**            ([repository](https://github.com/LeoTestard/Quasar))
 - **SOS**               ([repository](https://github.com/hawkw/sos-kernel))
+- **rCore**             ([repository](https://github.com/rcore-os/rCore))
 
 | Name            | Architectures   | Pure Rust                | Active? | Kernel architecture        | Target           | Userpace? | Optional GUI? | Contributors | Filesystem  | License                    |
 |-----------------|-----------------|--------------------------|---------|----------------------------|------------------|-----------|---------------|--------------|-------------|----------------------------|

@@ -34,6 +34,8 @@ It comes with a window manager as well as basic applications like an
 | **reenix**      | [Brown's CS167/9] | no                       | no      | Monolithic (current state) | PoC              | no        | no            | 3            | ?           | [unknown]                  |
 | **Quasar**      | x86_64          | ?                        | no      | ?                          | ?                | no        | no            | 2            | ?           | ?                          |
 | **Tifflin**     | x86_64/amd64    | almost                   | yes     | Monolithic                 | ?                | ?         | yes           | 1            | ISO9660     | 2-Clause-BSD               |
+| **rCore**     | x86_64/ARM64/RISC-V 32/RISC-V 64/MIPS-32    | yes                   | yes     | Monolithic                 | General purpose               | yes         | no           | 20            | SimpleFS | MIT               |
+
 
 Also worth noting: [Robigalia](https://github.com/robigalia/sel4-sys), a sel4 userspace, written in Rust.
 

@@ -29,7 +29,9 @@
 - https://github.com/rcore-os/rCore/wiki/tutorial
 
 ## 周进展
-- [第三周](https://github.com/LearningOS/rcore_step_by_step)
+- [第五周](https://github.com/LearningOS/rcore_step_by_step/issues/6)
+- [第四周](https://github.com/LearningOS/rcore_step_by_step/issues/5)
+- [第三周](https://github.com/LearningOS/rcore_step_by_step/issues/4)
 - [第二周](https://github.com/LearningOS/rcore_step_by_step/issues/1)
 - [第一周](https://github.com/LearningOS/old_rcore_step_by_step/issues/7)
 

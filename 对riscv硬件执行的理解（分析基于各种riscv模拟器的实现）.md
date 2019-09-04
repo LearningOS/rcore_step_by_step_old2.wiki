@@ -1,6 +1,6 @@
 ## 获取qemu中的硬件信息
 ```
--machine virt,dumpdtb=virt.out
+qemu-system-riscv32 -machine virt,dumpdtb=virt.out
 fdtdump virt.out
 ```
 

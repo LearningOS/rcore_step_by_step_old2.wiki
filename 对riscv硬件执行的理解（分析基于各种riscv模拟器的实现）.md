@@ -4,6 +4,7 @@ qemu-system-riscv32 -machine virt,dumpdtb=virt.out
 fdtdump virt.out
 ```
 ## qemu -machine virt的内存布局
+在 QEMU 中的物理内存以结构体 struct MemoryRegion 表示
 ```
 in hw/riscv/virt.c中
 static const struct MemmapEntry {

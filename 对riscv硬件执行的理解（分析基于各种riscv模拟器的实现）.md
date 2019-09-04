@@ -1,3 +1,9 @@
+## 获取qemu中的硬件信息
+```
+-machine virt,dumpdtb=virt.out
+fdtdump virt.out
+```
+
 ## 硬件取指令的过程
 用understand分析工具，对spike模拟器进行分析，下面的描述基于对spike的理解。
 ### riscv cpu fetch/decode/execute loop

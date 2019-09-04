@@ -28,3 +28,6 @@ mmu::load_insn --> mmu::refill_icache --> mmu::translate_insn_addr
 --> mmu::walk --> decode_vm_info
 walk基于decode_vm_info根据PRV mode和SATP信息得到内存转换信息，进行物理地址到虚拟地址的转换或不做转换的工作。
 ```
+
+## reference
+- https://www.sifive.com/blog/risc-v-qemu-part-1-privileged-isa-hifive1-virtio

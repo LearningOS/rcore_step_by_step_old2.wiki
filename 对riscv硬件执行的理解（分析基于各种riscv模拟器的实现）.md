@@ -34,6 +34,31 @@ addr=0000000000001020 size=0x0009b1 mem=rom name="mrom.fdt"
 - target-arch/translate.c:  将guest code转成TCG操作码
 - tcg/arch/tcg-target.c:    将TCG代码转化生成host code
 - cpu-exec.c:  cpu-exec函数主要寻找/生成下一个TB并执行
+```
+START      - END         REGION
+0x0        - 0x100      QEMU VIRT_DEBUG
+0x1000     - 0x12000    QEMU MROM (includes hard-coded reset vector; device tree)
+```
+在0x1000处有reset代码（hw/riscv/virt.c）
+```
+    /* reset vector */
+    uint32_t reset_vec[8] = {
+        0x00000297,                  /* 1:  auipc  t0, %pcrel_hi(dtb) */
+        0x02028593,                  /*     addi   a1, t0, %pcrel_lo(1b) */
+        0xf1402573,                  /*     csrr   a0, mhartid  */
+#if defined(TARGET_RISCV32)
+        0x0182a283,                  /*     lw     t0, 24(t0) */
+#elif defined(TARGET_RISCV64)
+        0x0182b283,                  /*     ld     t0, 24(t0) */
+#endif
+        0x00028067,                  /*     jr     t0 */
+        0x00000000,
+        memmap[VIRT_DRAM].base,      /* start: .dword memmap[VIRT_DRAM].base */
+        0x00000000,
+                                     /* dtb: */
+    };
+```
+最后执行会'jr     t0'，跳到memmap[VIRT_DRAM].base处执行，即0x80000000处，这里可以放m-mode的bootloader or OS
 
 ## 硬件取指令的过程
 用understand分析工具，对spike模拟器进行分析，下面的描述基于对spike-20190902和qemu-3.1.0的理解。

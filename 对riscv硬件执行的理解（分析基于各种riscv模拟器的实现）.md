@@ -22,7 +22,12 @@ static const struct MemmapEntry {
 };
 ```
 在qemu的monitor中执行'info memory_size_summary'可以看到dram的大小，执行'info roms'可以看到不同被占用的内存情况
-
+```
+(qemu) info roms
+addr=0000000000001000 size=0x000020 mem=rom name="mrom.reset"
+addr=0000000000001020 size=0x0009b1 mem=rom name="mrom.fdt"
+...
+```
 ## 硬件取指令的过程
 用understand分析工具，对spike模拟器进行分析，下面的描述基于对spike-20190902和qemu-3.1.0的理解。
 ### riscv cpu fetch/decode/execute loop

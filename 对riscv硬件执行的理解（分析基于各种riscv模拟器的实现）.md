@@ -28,6 +28,12 @@ addr=0000000000001000 size=0x000020 mem=rom name="mrom.reset"
 addr=0000000000001020 size=0x0009b1 mem=rom name="mrom.fdt"
 ...
 ```
+## qemu模拟cpu执行过程
+- vl.c:模拟循环：包括虚拟机机器环境初始化和CPU执行
+- target-arch/translate.c:  将guest code转成TCG操作码
+- tcg/arch/tcg-target.c:    将TCG代码转化生成host code
+- cpu-exec.c:  cpu-exec函数主要寻找/生成下一个TB并执行
+
 ## 硬件取指令的过程
 用understand分析工具，对spike模拟器进行分析，下面的描述基于对spike-20190902和qemu-3.1.0的理解。
 ### riscv cpu fetch/decode/execute loop

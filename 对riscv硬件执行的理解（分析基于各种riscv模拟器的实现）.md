@@ -70,8 +70,7 @@ insn_fetch_t fetch = mmu->load_insn(pc); //取指
 ...
 pc = execute_insn(this, pc, fetch); //执行
 ```
-这里需要分析在取指过程中，rv如何在不同mode下访问内存的。这里的大致流程是https://www.sifive.com/blog/risc-v-qemu-part-2-the-risc-v-qemu-port-is-upstream
-查看取指的虚地址vaddr,以及mode和satp情况：
+这里需要分析在取指过程中，rv如何在不同mode下访问内存的。这里的大致流程是查看取指的虚地址vaddr,以及mode和satp情况：
 
 - 如果当前是m-mode，则vaddr==paddr
 - 如果当前是s-mode 32/64,且SATP的MODE位为0,则vaddr==paddr

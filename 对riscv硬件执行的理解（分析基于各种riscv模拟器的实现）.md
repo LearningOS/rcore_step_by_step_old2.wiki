@@ -3,6 +3,26 @@
 qemu-system-riscv32 -machine virt,dumpdtb=virt.out
 fdtdump virt.out
 ```
+## qemu -machine virt的内存布局
+```
+in hw/riscv/virt.c中
+static const struct MemmapEntry {
+    hwaddr base;
+    hwaddr size;
+} virt_memmap[] = {
+    [VIRT_DEBUG] =    {        0x0,      0x100 },
+    [VIRT_MROM] =     {     0x1000,    0x11000 },
+    [VIRT_TEST] =     {   0x100000,     0x1000 },
+    [VIRT_CLINT] =    {  0x2000000,    0x10000 },
+    [VIRT_PLIC] =     {  0xc000000,  0x4000000 },
+    [VIRT_UART0] =    { 0x10000000,      0x100 },
+    [VIRT_VIRTIO] =   { 0x10001000,     0x1000 },
+    [VIRT_DRAM] =     { 0x80000000,        0x0 }, //ram的缺省size是128MB
+//可以调整dram的大小，比如通过 ‘qemu -m 4G’ 来调整大小到4GB
+};
+
+
+```
 
 ## 硬件取指令的过程
 用understand分析工具，对spike模拟器进行分析，下面的描述基于对spike-20190902和qemu-3.1.0的理解。

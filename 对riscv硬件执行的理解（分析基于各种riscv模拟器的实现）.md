@@ -20,8 +20,6 @@ static const struct MemmapEntry {
     [VIRT_DRAM] =     { 0x80000000,        0x0 }, //ram的缺省size是128MB
 //可以调整dram的大小，比如通过 ‘qemu -m 4G’ 来调整大小到4GB
 };
-
-
 ```
 
 ## 硬件取指令的过程

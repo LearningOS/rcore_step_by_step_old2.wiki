@@ -29,6 +29,8 @@
 - https://github.com/rcore-os/rCore/wiki/tutorial
 
 ## 周进展
+第十周是学习结束周。如要要毕业，请完成一项毕业项目，并告知我们，祝你成功！
+
 - [第十周](https://github.com/LearningOS/rcore_step_by_step/issues/16)
 - [第九周](https://github.com/LearningOS/rcore_step_by_step/issues/13)
 - [第八周](https://github.com/LearningOS/rcore_step_by_step/issues/10)

@@ -29,13 +29,21 @@
 - https://github.com/rcore-os/rCore/wiki/tutorial
 
 ## 周进展
+- [第十周](https://github.com/LearningOS/rcore_step_by_step/issues/16)
+- [第九周](https://github.com/LearningOS/rcore_step_by_step/issues/13)
+- [第八周](https://github.com/LearningOS/rcore_step_by_step/issues/10)
+- [第七周](https://github.com/LearningOS/rcore_step_by_step/issues/9)
+- [第六周](https://github.com/LearningOS/rcore_step_by_step/issues/8)
 - [第五周](https://github.com/LearningOS/rcore_step_by_step/issues/6)
 - [第四周](https://github.com/LearningOS/rcore_step_by_step/issues/5)
 - [第三周](https://github.com/LearningOS/rcore_step_by_step/issues/4)
 - [第二周](https://github.com/LearningOS/rcore_step_by_step/issues/1)
 - [第一周](https://github.com/LearningOS/old_rcore_step_by_step/issues/7)
 
+## rCore毕业项目
+- [rCore毕业项目](https://github.com/rcore-os/rCore/wiki/tutorial#step-3-%E6%AF%95%E4%B8%9A%E9%A1%B9%E7%9B%AE)
+
 ## rCore挑战项目
 - [rCore挑战项目](https://github.com/rcore-os/rCore/wiki/Challenges)
 
-如完成其中一个项目，可免试到清华大学计算机系操作系统课题组进行科研实习等
+如完成其中一个毕业项目或挑战项目，将在网上公布，并可免试到清华大学计算机系操作系统课题组进行科研实习等

@@ -42,6 +42,9 @@
 - [第二周](https://github.com/LearningOS/rcore_step_by_step/issues/1)
 - [第一周](https://github.com/LearningOS/old_rcore_step_by_step/issues/7)
 
+## the doc of rcore step by step
+https://learningos.github.io/rcore_step_by_step_webdoc/
+
 ## rCore毕业项目
 - [rCore毕业项目](https://github.com/rcore-os/rCore/wiki/tutorial#step-3-%E6%AF%95%E4%B8%9A%E9%A1%B9%E7%9B%AE)
 
